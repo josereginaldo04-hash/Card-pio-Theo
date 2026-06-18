@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Padaria Express - Pagamento</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body class="bg-light">
+
+    <nav class="navbar navbar-expand-lg navbar-dark bg-dark fixed-top">
+        <div class="container-fluid">
+            <a class="navbar-brand" href="index.html">🥐 Padaria Express</a>
+        </div>
+    </nav>
+
+    <main class="container py-5 mt-5">
+        <div class="row justify-content-center">
+            <div class="col-md-8 col-lg-6">
+                <div class="card shadow-sm p-4 mt-3">
+                    <h2 class="mb-4 text-center">💳 Forma de Pagamento</h2>
+                    
+                    <form action="confirmacao.html" method="GET">
+                        
+                        <div class="form-check p-3 border rounded mb-3 bg-white">
+                            <input class="form-check-input ms-1 me-2" type="radio" name="formaPagamento" id="pix" checked>
+                            <label class="form-check-input-label fw-bold" for="pix">
+                                Pagar com PIX (Rápido e Seguro)
+                            </label>
+                            <div class="text-muted small ms-4">O código copia e cola será gerado na próxima tela.</div>
+                        </div>
+
+                        <div class="form-check p-3 border rounded mb-3 bg-white">
+                            <input class="form-check-input ms-1 me-2" type="radio" name="formaPagamento" id="cartao">
+                            <label class="form-check-input-label fw-bold" for="cartao">
+                                Cartão na Entrega (Crédito/Débito)
+                            </label>
+                            <div class="text-muted small ms-4 text-danger">⚠️ O motoqueiro levará a maquineta até você.</div>
+                        </div>
+
+                        <div class="form-check p-3 border rounded mb-3 bg-white">
+                            <input class="form-check-input ms-1 me-2" type="radio" name="formaPagamento" id="dinheiro">
+                            <label class="form-check-input-label fw-bold" for="dinheiro">
+                                Dinheiro na Entrega
+                            </label>
+                            <div class="mt-2 ms-4">
+                                <label for="troco" class="form-label small text-muted">Precisa de troco? Se sim, para quanto?</label>
+                                <input type="text" class="form-control form-control-sm" id="troco" placeholder="Ex: Troco para R$ 50,00">
+                            </div>
+                        </div>
+
+                        <button type="submit" class="btn btn-success w-100 py-2 fw-bold mt-4">Confirmar e Finalizar Pedido</button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
